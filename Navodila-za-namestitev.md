@@ -88,6 +88,8 @@ npm start
 
 3. Zagon strežnika če še ni zagnan
 
+-
+
 ## Dodatno
 
 - Za več informacij o infrastrukturi in CI/CD glej poglavje "Dokumentacija izvedenih lastnosti".

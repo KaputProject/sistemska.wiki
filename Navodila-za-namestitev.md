@@ -61,6 +61,42 @@ npm start
 
 ---
 
+## CI/CD z GitHub Actions in Docker Hub
+
+### Kaj je nastavljeno:
+
+- **GitHub Actions workflow** ob `push` na `main` ali `develop` vejo:
+  - Zgradi novo Docker sliko
+  - Potisne jo na Docker Hub
+  - Pošlje webhook na Azure strežnik
+- **Azure VM** z Dockerjem posluša webhook in:
+  - Ustavi star container
+  - Povleče novo sliko z Docker Huba
+  - Zažene novo verzijo
+
+### Zahteve in koraki:
+
+1. **Docker Hub račun**:
+
+   - Ustvari repozitorij npr. `ime-uporabnika/ime-aplikacije`
+
+2. **Secrets v GitHub repozitoriju**:
+
+   - `DOCKER_USERNAME`
+   - `DOCKER_PASSWORD`
+   - `WEBHOOK_URL`
+
+3. **Webhook konfiguracija na strežniku**:
+
+   - Python skripta, ki posluša POST request in znova zažene aplikacijo:
+
+```bash
+curl -X POST http://<vm-ip>:<port>/update
+```
+
+4. **CI konfiguracija (**\`\`**)**:
+
+
 ## Dodatno
 
 - Za več informacij o infrastrukturi in CI/CD glej poglavje "Dokumentacija izvedenih lastnosti".

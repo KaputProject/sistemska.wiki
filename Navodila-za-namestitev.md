@@ -84,11 +84,12 @@ npm start
 
    - `DOCKER_USERNAME`
    - `DOCKER_PASSWORD`
-   - `WEBHOOK_URL` (url Azure strežnika)
+   - `WEBHOOK_URL` (ip naslov Azure strežnika)
 
-3. Zagon strežnika če še ni zagnan
+3. Zagon strežnika če še ni zagnan:
 
--
+   - push na main ali develop (različna strežnika)
+   - dostop oziroma pogon aplikacije na URL-ju s server ip naslovom
 
 ## Dodatno
 

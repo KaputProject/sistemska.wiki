@@ -25,3 +25,8 @@ Zapisali smo končno dokumentacijo našega projektnega dela izgradnje spletne ap
 - arhitektura programske rešitve s prikazom arhitekture na diagramu, razrednim diagramom in opisom tehnologije, knjižnic, API-jev, komunikacijskih protokolov
 - DevOps (CI/CD) z vsemi fazami DevOps metodologije razvoja naše aplikacije in diagramom poteka akcij Webhook protokola, GitHub akcij
 - varnost programske rešitve z uporabo požarnega zidu, omejevanjem uporabnikov, dodeljevanjem varnostnih vlog uporabnikom, varovanjem podatkov
+
+## Sistemske zahteve
+#### Programska oprema
+- Docker Desktop
+

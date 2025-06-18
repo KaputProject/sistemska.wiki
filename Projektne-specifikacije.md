@@ -26,7 +26,10 @@ Zapisali smo končno dokumentacijo našega projektnega dela izgradnje spletne ap
 - DevOps (CI/CD) z vsemi fazami DevOps metodologije razvoja naše aplikacije in diagramom poteka akcij Webhook protokola, GitHub akcij
 - varnost programske rešitve z uporabo požarnega zidu, omejevanjem uporabnikov, dodeljevanjem varnostnih vlog uporabnikom, varovanjem podatkov
 
-## Sistemske zahteve
-#### Programska oprema
+## 3. Sistemske zahteve
+#### 3.1 Strojna oprema
+- Minimalno: 2 jedrni CPU, 4 GB RAM
+- Priporočeno: 4 jedrni CPU, 16 GB RAM
+#### 3.2 Programska oprema
 - Docker Desktop
 

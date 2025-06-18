@@ -78,24 +78,15 @@ npm start
 
 1. **Docker Hub račun**:
 
-   - Ustvari repozitorij npr. `ime-uporabnika/ime-aplikacije`
+   - Pridobitev Docker repozitorija za uporabniško ime in geslo (DOCKER_USERNAME, DOCKER_PASSWORD)
 
-2. **Secrets v GitHub repozitoriju**:
+2. **Nastavljanje Secrets v GitHub repozitoriju**:
 
    - `DOCKER_USERNAME`
    - `DOCKER_PASSWORD`
-   - `WEBHOOK_URL`
+   - `WEBHOOK_URL` (url Azure strežnika)
 
-3. **Webhook konfiguracija na strežniku**:
-
-   - Python skripta, ki posluša POST request in znova zažene aplikacijo:
-
-```bash
-curl -X POST http://<vm-ip>:<port>/update
-```
-
-4. **CI konfiguracija (**\`\`**)**:
-
+3. Zagon strežnika če še ni zagnan
 
 ## Dodatno
 
